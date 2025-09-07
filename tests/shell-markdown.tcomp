@@ -1,0 +1,3 @@
+<tcomp href="/html.tcomp">
+    <tcomp shell="echo '# list'; echo; ls dir | sed 's/^/ - /'; echo; printf '```python\nfrom reliq import reliq\nprint(2+8)\n```'" markdown />
+</tcomp>

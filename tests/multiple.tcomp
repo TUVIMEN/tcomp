@@ -1,0 +1,13 @@
+<tcomp href="html.tcomp">
+    <header>
+        <ul>
+            <tcomp insides />
+        </ul>
+    </header>
+    SOMETHING IN BETWEEN
+    <footer>
+        <ul>
+            <tcomp insides />
+        </ul>
+    </footer>
+</tcomp>

@@ -1,0 +1,3 @@
+<tcomp href="/html.tcomp">
+    <tcomp shell='ls dir | sed "s/^/<li>/;s#\$#</li>#"; echo "<tcomp shell=\"ls dir\" />"' base32 />
+</tcomp>

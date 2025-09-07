@@ -1,0 +1,9 @@
+<!DOCTYPE HTML>
+<html>
+    <head>
+        <title>page</title>
+    </head>
+    <body>
+        <tcomp insides />
+    </body>
+</html>

@@ -1,0 +1,36 @@
+[project]
+name = "tcomp"
+version = "0.0.1"
+description = "Simple html templater utility"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "GPLv3"}
+keywords = ["html", "templater"]
+authors = [
+  {name = "Dominik Stanisław Suchora", email = "hexderm@gmail.com" }
+]
+
+dependencies = ['reliq']
+
+classifiers = [
+  "Development Status :: 4 - Beta",
+
+  "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
+
+  "Operating System :: OS Independent",
+
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.8",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3 :: Only",
+]
+
+[project.urls]
+"Homepage" = "https://github.com/TUVIMEN/tcomp"
+
+[project.scripts]
+tcomp = "tcomp.__init__:main"

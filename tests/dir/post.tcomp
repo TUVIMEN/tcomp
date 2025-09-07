@@ -1,0 +1,13 @@
+<tcomp href="/html.tcomp">
+    <header>
+        <ul>
+            <li>Main page</li>
+            <li>Posts</li>
+            <li>Contact</li>
+        </ul>
+    </header>
+    <main>
+        <tcomp insides />
+    </main>
+    <footer>2025</footer>
+</tcomp>

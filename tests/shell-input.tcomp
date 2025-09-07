@@ -1,0 +1,33 @@
+before1
+
+<tcomp href="/html.tcomp">
+    before
+
+    <div>
+        <tcomp shell='ls dir' >
+            content
+            <tcomp href="/multiple.tcomp" />
+        </tcomp>
+    </div>
+
+    between
+
+    <div>
+        <tcomp shell='ls dir; echo "<tcomp insides />"' >
+            content
+            <tcomp href="/multiple.tcomp" />
+        </tcomp>
+    </div>
+
+    between
+
+    <div>
+        <tcomp shell='ls dir; echo "<tcomp insides />"'base32 >
+            content
+        </tcomp>
+    </div>
+
+    after
+</tcomp>
+
+after1

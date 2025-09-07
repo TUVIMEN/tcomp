@@ -1,0 +1,20 @@
+<tcomp href="/html.tcomp">
+    <div>
+        <tcomp href="multiple.tcomp" />
+    </div>
+    <div>
+        <tcomp href="multiple.tcomp" html />
+    </div>
+    <div>
+        <tcomp href="multiple.tcomp" file />
+    </div>
+    <div>
+        <tcomp href="multiple.tcomp" base32 />
+    </div>
+    <div>
+        <tcomp href="multiple.tcomp" base64 />
+    </div>
+    <div>
+        <tcomp href="multiple.tcomp" markdown />
+    </div>
+</tcomp>
