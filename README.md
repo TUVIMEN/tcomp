@@ -54,11 +54,11 @@ tcomp --root-path site site/posts/index.tcomp out/posts/index.html
 When input comes from a file it's directory is used for finding dependencies using relative paths, when passing input from `stdin` this path has to be specified with `--path`
 
 ```shell
-echo "
+echo '
     <tcomp href="post.tcomp">
         <tcomp shell="cat site/posts/1.md" markdown />
     </tcomp>
-" | tcomp --root-path site --path site/posts > out/posts/1.html
+' | tcomp --root-path site --path site/posts > out/posts/1.html
 ```
 
 By default compilation happens in dynamic mode, `--static` flag changes mode to static
